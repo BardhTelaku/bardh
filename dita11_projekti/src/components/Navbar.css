@@ -1,0 +1,12 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+a:hover {
+    color:blue;
+}
+#root{
+    width: 100%;
+    
+}

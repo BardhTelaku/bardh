@@ -1,0 +1,7 @@
+{
+    "list":[
+        {"id": 1, "name": "Bardh", "age": 16, "city": "Prizren"},
+        {"id": 2, "name": "Telaku", "age": 17, "city": "Prishtin"}
+    ]
+    
+}

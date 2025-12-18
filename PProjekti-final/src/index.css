@@ -1,0 +1,73 @@
+body.light {
+  background: #f1f1f1;
+  color: #111;
+}
+
+body.dark {
+  background: #111;
+  color: white;
+}
+
+.dark-btn {
+  background: transparent;
+  border: 1px solid gray;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: inherit;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.filters button {
+  padding: 10px 15px;
+  background: #333;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+body.light .filters button {
+  background: #ddd;
+  color: #111;
+}
+.loader {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.skeleton {
+  height: 280px;
+  background: linear-gradient(90deg, #222, #444, #222);
+  background-size: 200%;
+  animation: loading 1.4s infinite;
+  border-radius: 10px;
+}
+
+@keyframes loading {
+  to {
+    background-position: -200%;
+  }
+}
+.movie-card {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+  opacity: 0;
+  animation: fadeIn 0.6s forwards;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

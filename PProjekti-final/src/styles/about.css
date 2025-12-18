@@ -1,0 +1,12 @@
+.about-page {
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.about-page h1 {
+  margin-bottom: 10px;
+}
+
+.about-page ul {
+  padding-left: 20px;
+}

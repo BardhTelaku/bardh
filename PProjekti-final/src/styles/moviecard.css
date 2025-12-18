@@ -1,0 +1,17 @@
+.movie-card {
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 8px;
+}

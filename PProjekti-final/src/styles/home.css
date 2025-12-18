@@ -1,0 +1,46 @@
+.hero {
+  background-image: url("https://wallpapercave.com/wp/wp6608025.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 40px;
+  width: 100%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #e50914;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #b00610;
+}
+
+.movie-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}

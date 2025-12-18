@@ -1,0 +1,44 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000;
+}
+
+.mySwiper {
+  width: 100%;
+  height: 100vh;  /* full ekran */
+}
+
+.swiper-slide {
+  width: 100%;
+  height: 100vh;  /* slide full height */
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* foto full */
+}
+
+/* -------------------------------------------
+   P A G I N A T I O N   O V E R L A Y
+------------------------------------------- */
+.swiper-pagination {
+  position: absolute;
+  bottom: 30px;     /* brenda fotos */
+  z-index: 9999;
+}
+
+.swiper-pagination-bullet {
+  background: rgba(255,255,255,0.3); /* transparente */
+  width: 10px;
+  height: 10px;
+  opacity: 1;
+  transition: 0.3s;
+}
+
+.swiper-pagination-bullet-active {
+  background: rgba(255,255,255,0.9);  /* më e bardhë */
+  transform: scale(1.4);
+}
